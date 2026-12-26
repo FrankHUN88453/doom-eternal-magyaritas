@@ -56,6 +56,8 @@ section>h2{font-size:30px;margin-bottom:22px}
 .ketto h2{font-size:30px}
 footer{margin-top:72px;padding:24px 0 32px;color:#aaa498;font:14px/1.5 "Segoe UI",system-ui,sans-serif}
 footer p{max-width:80ch}
+.letoltesek{margin-bottom:14px;color:var(--szoveg);font:400 19px/1.4 "Eternal","Segoe UI",sans-serif}
+.letoltesek strong{margin-left:4px;color:var(--zold);font-size:24px}
 @media (max-width:820px){
  body{font-size:18px;background-attachment:scroll}
  .hos{min-height:0;align-items:end}
