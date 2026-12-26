@@ -1,0 +1,70 @@
+@font-face{font-family:"Eternal";font-weight:700;font-display:swap;src:url(betuk/eternal_bold.woff2) format("woff2")}
+@font-face{font-family:"Eternal";font-weight:400;font-display:swap;src:url(betuk/eternal_regular.woff2) format("woff2")}
+:root{--zold:#e6f56a;--halvany:#a8b84a;--narancs:#ffb46a;--szoveg:#e8e4d8;--tompa:#c8c2b2;--alap:#0a0605;--vonal:#7e8f2a}
+*{box-sizing:border-box}
+html{background:var(--alap);color-scheme:dark;scrollbar-color:var(--zold) var(--alap)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--szoveg);font:400 19px/1.5 "Eternal","Segoe UI",sans-serif;background:#0a0605 url(kepek/hatter.jpg) center top/cover fixed}
+/* Szálló parázs: a háttér előtt, minden más mögött */
+body{isolation:isolate}
+#parazs{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+h1,h2,h3{font-weight:700;color:var(--zold);line-height:1.15;margin:0;text-transform:uppercase;text-wrap:balance}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+a{color:var(--zold)}
+a:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+.lap{width:min(1120px,100% - 40px);margin-inline:auto}
+main{flex:1}
+.keret{position:relative;overflow:hidden;border:2px solid var(--zold);border-radius:20px;background:#0a0605}
+/* A játék gombjai: a kép maga a gomb */
+.gomb{display:inline-grid;place-items:center;text-align:center;text-decoration:none;text-transform:uppercase;font-weight:700;color:var(--zold);background:url(kepek/gomb_alap.png) center/100% 100% no-repeat;min-height:46px;padding:4px 44px;font-size:18px}
+.gomb:hover,.gomb:focus-visible{background-image:url(kepek/gomb_hover.png);color:#fff}
+.gomb:active{background-image:url(kepek/gomb_nyomva.png)}
+.gomb.fo{background-image:url(kepek/fo_alap.png);width:min(100%,506px);min-height:72px;font-size:26px}
+.gomb.tiltva,.gomb.tiltva:hover{background-image:url(kepek/fo_tiltva.png);color:#a5a59c;cursor:default}
+/* Nyitókép */
+.hos{min-height:min(640px,78vh);display:flex;align-items:center}
+.hos{background:#0a0605 url(kepek/home-bg.jpg) 0 center/cover}
+.hos::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0a0605 0,#0a0605e8 30%,#0a060566 52%,#0a060500 72%)}
+/* Két előzetes váltakozva a cím és a gomb mögött */
+.hos video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0;transition:opacity .8s}
+.hos video.megy{opacity:1}
+#zenegomb{position:fixed;z-index:10;right:24px;bottom:22px;min-height:40px;min-width:166px;padding:2px 24px;font-size:17px;display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;background-color:transparent;font-family:inherit;cursor:pointer;filter:drop-shadow(0 2px 6px #000)}
+#zenegomb.nema .hullam,#zenegomb:not(.nema) .x{display:none}
+#zenegomb:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hos>div{position:relative;z-index:2;padding:48px;max-width:640px;display:grid;gap:18px;justify-items:start}
+.hos h1{font-size:clamp(38px,6vw,64px)}
+.hos img{width:230px;height:auto}
+.alcim{color:var(--narancs);font-size:22px}
+.hamarosan{font-weight:700;color:var(--narancs);text-transform:uppercase}
+section{margin-top:64px}
+section>h2{font-size:30px;margin-bottom:22px}
+.lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:34px 36px}
+.lista h3{font-size:20px;margin-bottom:6px;padding-left:42px;min-height:32px;display:flex;align-items:center;background:url(kepek/pipa_zart.png) 0 center/32px no-repeat}
+.lista .teljes{grid-column:1/-1}
+.pelda{display:block;margin-bottom:16px;border:2px solid var(--vonal);border-radius:12px;overflow:hidden;cursor:zoom-in}
+.pelda:hover{border-color:var(--zold)}
+.pelda img{display:block;width:100%;height:auto}
+#nagykep{padding:0;border:2px solid var(--zold);border-radius:14px;overflow:hidden;background:#0a0605;max-width:none;max-height:none}
+#nagykep::backdrop{background:#000c}
+#nagykep form,#nagykep button{display:block;margin:0;padding:0;border:0;background:none;cursor:zoom-out}
+#nagykep img{display:block;width:auto;height:auto;max-width:94vw;max-height:92vh}
+.nagyit{display:block;cursor:zoom-in}
+.lista p,.ketto p{color:var(--tompa)}
+.kep{display:block;width:100%;height:auto}
+.ketto{display:grid;grid-template-columns:3fr 2fr;gap:40px;align-items:center}
+.ketto>div{display:grid;gap:16px}
+.ketto h2{font-size:30px}
+footer{margin-top:72px;padding:24px 0 32px;color:#aaa498;font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+footer p{max-width:80ch}
+@media (max-width:820px){
+ body{font-size:18px;background-attachment:scroll}
+ .hos{min-height:0;align-items:end}
+ .hos{background:#0a0605 url(kepek/home-bg.jpg) 52% top/auto 460px no-repeat}
+ .hos::before{background:linear-gradient(180deg,#0a060500 0,#0a060540 170px,#0a0605f0 350px,#0a0605 460px)}
+ .hos video{height:460px}
+ #zenegomb{right:14px;bottom:14px}
+ footer{padding-bottom:76px}
+ .hos>div{padding:300px 22px 28px}
+ .hos img{width:180px}
+ .ketto{grid-template-columns:1fr;gap:24px}
+ section{margin-top:48px}
+}

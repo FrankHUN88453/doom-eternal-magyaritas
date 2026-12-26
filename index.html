@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOOM Eternal magyarosítás</title>
+<meta name="description" content="DOOM Eternal magyarosítás magyar feliratokkal és textúrákkal, saját telepítővel, angol beszéddel. Hamarosan.">
+<meta property="og:title" content="DOOM Eternal magyarosítás">
+<meta property="og:description" content="Magyar feliratok és textúrák, saját telepítővel. Hamarosan.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://frankhun88453.github.io/doom-eternal-magyaritas/kepek/meg_doom.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="kepek/ikon.png">
+<link rel="preload" href="betuk/eternal_bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+<main class="lap" style="padding-top:28px">
+  <div class="keret hos">
+    <video src="video/elozetes_2.mp4" muted playsinline autoplay preload="auto" tabindex="-1" aria-hidden="true"></video>
+    <video src="video/elozetes_indulas.mp4" muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <div>
+    <img src="kepek/game-logo.png" width="427" height="281" alt="DOOM Eternal">
+    <h1>Magyarosítás</h1>
+    <p class="alcim">Rajongói fordítás magyar feliratokkal és textúrákkal.</p>
+    <!-- Megjelenéskor: <a class="gomb fo" href="LETÖLTÉSI LINK">Letöltés</a> -->
+    <span class="gomb fo tiltva">Hamarosan</span>
+  </div>
+  </div>
+
+  <section aria-labelledby="mit">
+    <h2 id="mit">Mit tud?</h2>
+    <ul class="lista">
+      <li><a class="pelda nagyit" href="kepek/magyar_felirat.webp"><img src="kepek/magyar_felirat_kicsi.webp" width="800" height="450" loading="lazy" alt="Magyar fegyvermód-választó: a Harci Sörétes és a módjai"></a><h3>Magyar felirat</h3><p>Magyar feliratok, menük, küldetések, Kódex, mérföldkövek és kihívások. Nem szinkron: a szereplők angolul beszélnek.</p></li>
+      <li><a class="pelda nagyit" href="kepek/magyar_texturak.webp"><img src="kepek/magyar_texturak_kicsi.webp" width="800" height="450" loading="lazy" alt="Magyar táblák és falfirkák a játékból, mellettük az EXTRA ÉLET 3D modell a Slayer sisakjával"></a><h3>Magyar textúrák</h3><p>Magyar táblák, plakátok, falfirkák és floppyk az eredetiek stílusában. Az 1-UP 3D modellje is magyar: EXTRA ÉLET. Kihagyható.</p></li>
+      <li><a class="pelda nagyit" href="kepek/reklammentes_menu.webp"><img src="kepek/reklammentes_menu_kicsi.webp" width="800" height="450" loading="lazy" alt="A játék magyar főmenüje reklámok nélkül"></a><h3>Reklámblokkoló</h3><p>Eltünteti a reklámokat a főmenüből. Kihagyható.</p></li>
+      <li><a class="pelda nagyit" href="kepek/atlatszo_menu.webp"><img src="kepek/atlatszo_menu_kicsi.webp" width="800" height="450" loading="lazy" alt="Magyar szünetmenü, mögötte az elmosott játékkép"></a><h3>Átlátszó menü</h3><p>Elmosott játékkép a szünetmenü és a Dosszié mögött. Kihagyható.</p></li>
+      <li class="teljes"><h3>Sebző kézütés</h3><p>Az alap ütés is sebez, két ütés elég egy Impnek.<br>Alapból ki van kapcsolva, online meccshez ne használd.</p></li>
+    </ul>
+  </section>
+
+  <section class="ketto" aria-labelledby="telepito">
+    <a class="nagyit" href="kepek/telepito.webp"><img class="kep" src="kepek/telepito.webp" width="1100" height="680" loading="lazy" alt="A magyarosítás telepítője: öt jelölőnégyzet és a Telepítés gomb a DOOM Slayer mellett"></a>
+    <div>
+      <h2 id="telepito">Egy kattintás</h2>
+      <p>A telepítő magától megkeresi a játékot. Ha nem találja, a DOOMEternalx64vk.exe fájlt kell kiválasztani.</p>
+      <p>A Steames verzióval készült. A GOG-os még nincs kipróbálva, ott az átlátszó menü egyelőre nem választható.</p>
+      <p>Módosítás előtt menti az eredeti fájlrészeket, így az Eltávolítás gomb bármikor visszaállítja az eredeti játékot.</p>
+      <p>A játékban a nyelv maradjon English, ennek a helyén jelenik meg a magyar.</p>
+    </div>
+  </section>
+</main>
+<footer class="lap"><p>Nem hivatalos, ingyenes rajongói munka. Nem áll kapcsolatban az id Software-rel vagy a Bethesdával. A DOOM Eternal név és grafika a jogtulajdonosoké.</p></footer>
+<dialog id="nagykep" aria-label="Nagyított kép"><form method="dialog"><button type="submit" aria-label="Kép bezárása"><img alt=""></button></form></dialog>
+<button class="gomb nema" id="zenegomb" type="button">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5v5h3.5L11 19V5L6.500 9.500z"/><path class="hullam" d="M14 9.500a3.500 3.500 0 0 1 0 5M16.500 7a7 7 0 0 1 0 10M19 4.500a10.500 10.500 0 0 1 0 15"/><path class="x" d="M15 9.500l5 5M20 9.500l-5 5"/></svg>
+  <span>Zene: ki</span>
+</button>
+<script src="parazs.js" defer></script>
+<script src="video.js" defer></script>
+<script src="zene.js" defer></script>
+<script src="kepek.js" defer></script>
+</body>
+</html>
